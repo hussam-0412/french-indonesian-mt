@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+/audit/
+/outputs_p4/
+/outputs_p4_quick/
+/flores200_dataset.tar.gz
